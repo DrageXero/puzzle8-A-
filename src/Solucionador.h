@@ -32,6 +32,25 @@ class Solucionador
          * @return Cantidad de estados explorados.
          */
         virtual int obtenerEstadosExplorados() const = 0;
+
+                /**
+         * @brief Sugiere el siguiente movimiento para acercarse a la meta.
+         * @param actual Tablero actual del jugador.
+         * @param meta Tablero que se quiere alcanzar.
+         * @param direccion (salida) Direccion en que debe moverse el hueco.
+         * @return true si hay sugerencia; false si ya esta resuelto o no tiene solucion.
+         */
+        bool sugerirJugada(const Tablero& actual, const Tablero& meta,
+                           Tablero::Direccion& direccion);
+
+        /**
+         * @brief Calcula la posicion de la ficha que hay que mover para seguir una direccion.
+         * @param tablero Tablero actual.
+         * @param direccion Direccion en que se mueve el hueco.
+         * @return Posicion (0 a 8) de la ficha que ocupara el hueco.
+         */
+        static int obtenerPosicionFichaAMover(const Tablero& tablero,
+                                              Tablero::Direccion direccion);
 };
 
 #endif
