@@ -129,7 +129,7 @@ class GrafoEstados
             Arista* aristas;
             bool explorado;
         };
-
+        
         Vertice* vertices_;       // Arreglo dinamico de vertices
         int capacidad_;           // Cuantos vertices caben
         int cantidadVertices_;    // Cuantos vertices hay

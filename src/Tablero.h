@@ -59,6 +59,26 @@ class Tablero
          */
         long obtenerClave() const;
 
+        /**
+         * @brief Cuenta las inversiones del tablero (sin contar el hueco).
+         *
+         * Una inversion es un par de fichas donde la mayor aparece antes que la menor
+         * al leer el tablero por filas.
+         *
+         * @return Numero de inversiones.
+         */
+        int contarInversiones() const;
+
+        /**
+         * @brief Indica si este tablero puede transformarse en la meta con movimientos.
+         *
+         * Solo se puede si los dos tableros tienen la misma paridad de inversiones.
+         *
+         * @param meta Tablero al que se quiere llegar.
+         * @return true si existe una solucion.
+         */
+        bool puedeLlegarA(const Tablero& meta) const;
+
         /// Devuelve la posicion del 0 al 8 en la que esta el hueco
         int obtenerPosicionVacio() const; 
 

@@ -245,3 +245,41 @@ long Tablero::obtenerClave() const
 
     return clave;
 }
+
+/**
+ * @brief Cuenta las inversiones del tablero (sin contar el hueco).
+ * @return Numero de inversiones.
+ */
+int Tablero::contarInversiones() const
+{
+    int inversiones = 0;
+
+    for (int i = 0; i < TOTAL_CASILLAS; i++)
+    {
+        if (casillas_[i] == 0)
+        {
+            continue;   // el hueco no cuenta
+        }
+
+        for (int j = i + 1; j < TOTAL_CASILLAS; j++)
+        {
+            // una inversion: la ficha de la izquierda es mayor que una de su derecha
+            if (casillas_[j] != 0 && casillas_[i] > casillas_[j])
+            {
+                inversiones++;
+            }
+        }
+    }
+
+    return inversiones;
+}
+
+/**
+ * @brief Indica si este tablero puede transformarse en la meta con movimientos.
+ * @param meta Tablero al que se quiere llegar.
+ * @return true si los dos tableros tienen la misma paridad de inversiones.
+ */
+bool Tablero::puedeLlegarA(const Tablero& meta) const
+{
+    return contarInversiones() % 2 == meta.contarInversiones() % 2;
+}
