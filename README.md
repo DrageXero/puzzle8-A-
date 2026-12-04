@@ -23,10 +23,13 @@ Proyecto de C++ del juego del 8-puzzle con interfaz gráfica en SFML y resoluci�
 
 ## Cómo compilar y correr
 
-Necesitas CMake, un compilador de C++17 y SFML (`Graphics` y `Audio`).
+Necesitas CMake, un compilador de C++ y SFML.
 Desde la carpeta raíz del proyecto:
 
 ```bash
 cmake -S . -B build
 cmake --build build
 ./build/puzzle8
+
+## Integrante
+- Diego Leonardo Maldonado Ramírez

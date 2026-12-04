@@ -5,7 +5,6 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
-# Busca SFML 3 (si usas SFML 2, cambia a: find_package(SFML 2.5 COMPONENTS graphics audio window system REQUIRED))
 find_package(SFML 3 COMPONENTS Graphics Audio REQUIRED)
 
 set(FUENTES_BLOQUE1
