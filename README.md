@@ -1,4 +1,4 @@
-# Puzzle 8 (A* + SFML)
+# Puzzle 8 
 
 Proyecto de C++ del juego del 8-puzzle con interfaz gráfica en SFML y resolución usando el algoritmo A* con distancia Manhattan.
 
