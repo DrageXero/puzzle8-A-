@@ -30,6 +30,7 @@ Desde la carpeta raíz del proyecto:
 cmake -S . -B build
 cmake --build build
 ./build/puzzle8
+```
 
 Integrantes
 - Diego Leonardo Maldonado Ramírez
