@@ -12,7 +12,7 @@ Proyecto de C++ del juego del 8-puzzle con interfaz gráfica en SFML y resoluci�
   - Permite cambiar fichas del tablero inicial y del tablero meta (o poner un inicio aleatorio y la meta estándar).
   - Busca el camino con A*, muestra cuántos movimientos toma y cuántos estados exploró (o avisa si no tiene solución), y deja avanzar o retroceder paso a paso o en automático.
 - **Sonido y puntuaciones:**
-  - Los sonidos se generan en el código con SFML sin necesitar archivos `.wav`/`.ogg`.
+  - Los sonidos se generan en el código con SFML
   - Las puntuaciones se guardan en `puntuaciones.txt` en la raíz del proyecto.
 
 ## Organización de carpetas
@@ -31,5 +31,5 @@ cmake -S . -B build
 cmake --build build
 ./build/puzzle8
 
-## Integrante
+Integrantes
 - Diego Leonardo Maldonado Ramírez
